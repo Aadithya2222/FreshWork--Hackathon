@@ -1,0 +1,10 @@
+.vercel
+.venv
+backend/venv/
+backend/__pycache__/
+__pycache__/
+*.db
+*.sqlite3
+*.log
+.env
+.DS_Store
