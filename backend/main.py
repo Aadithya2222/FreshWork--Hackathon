@@ -140,7 +140,7 @@ def submit_agent_query(req: AgentQueryRequest, db: Session = Depends(get_db)):
         result = orchestrator.process_query(
             employee_id=req.employee_id,
             message=req.message,
-            request_id=req.request_id
+            request_id=getattr(req, 'request_id', None)
         )
         return result
     except Exception as e:

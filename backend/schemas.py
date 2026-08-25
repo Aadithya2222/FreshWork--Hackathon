@@ -63,6 +63,7 @@ class KnowledgeCreate(BaseModel):
 class AgentQueryRequest(BaseModel):
     employee_id: str
     message: str
+    request_id: Optional[str] = None
 
 
 class LoginRequest(BaseModel):
